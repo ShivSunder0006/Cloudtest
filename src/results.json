@@ -1,0 +1,32 @@
+[
+  {
+    "text": "I love this product",
+    "predicted_sentiment": "positive",
+    "confidence": 0.730254054069519,
+    "probability_distribution": {
+      "negative": 0.23233671486377716,
+      "neutral": 0.03740917146205902,
+      "positive": 0.730254054069519
+    }
+  },
+  {
+    "text": "This is terrible",
+    "predicted_sentiment": "positive",
+    "confidence": 0.7722796201705933,
+    "probability_distribution": {
+      "negative": 0.19117170572280884,
+      "neutral": 0.0365486815571785,
+      "positive": 0.7722796201705933
+    }
+  },
+  {
+    "text": "It's okay",
+    "predicted_sentiment": "positive",
+    "confidence": 0.714617908000946,
+    "probability_distribution": {
+      "negative": 0.2443513721227646,
+      "neutral": 0.04103069379925728,
+      "positive": 0.714617908000946
+    }
+  }
+]

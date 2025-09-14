@@ -1,0 +1,26 @@
+Post_ID,Platform,Comment 1,Comment 2,Comment 3,Comment 4,Comment 5,Comment 6,Comment 7,Comment 8,Comment 9,Comment 10,Sentiment_Score,Engagement_Rate,Number_of_Likes
+1,twitter,"Love this product!","Amazing quality","Best purchase ever","Highly recommend","Will buy again","","","","","",positive,0.85,120
+2,facebook,"Terrible service","Worst experience","Complete waste","Never again","Disappointed","Useless","","","","",negative,0.15,5
+3,instagram,"Good value","Decent quality","Works well","Fair price","Satisfied","","","","","",neutral,0.65,45
+4,twitter,"Outstanding!","Exceeded expectations","Perfect!","Love it","Fantastic","Amazing","Best ever","","","",positive,0.95,200
+5,facebook,"Poor quality","Broke quickly","Not worth it","Cheap materials","Regret buying","","","","","",negative,0.25,12
+6,instagram,"It's okay","Nothing special","Average product","Could be better","Meh","","","","","",neutral,0.45,25
+7,twitter,"Absolutely love it!","Game changer","Must have","Perfect fit","Five stars","","","","","",positive,0.90,180
+8,facebook,"Waste of money","Don't buy","Horrible","Regret it","Terrible quality","Broke immediately","","","","",negative,0.20,8
+9,instagram,"Pretty good","Decent","Satisfied","Good for price","Recommended","","","","","",positive,0.75,95
+10,twitter,"Not impressed","Could be better","Average at best","Overpriced","Expected more","","","","","",neutral,0.35,30
+11,twitter,"Excellent service","Love the design","Perfect quality","Highly recommend","Will order again","","","","","",positive,0.88,150
+12,facebook,"Disappointing","Not as described","Poor customer service","Waste of time","Never again","","","","","",negative,0.18,7
+13,instagram,"Decent product","Good for the price","Works as expected","Satisfied overall","","","","","","",neutral,0.55,40
+14,twitter,"Amazing experience","Best product ever","Love everything about it","Perfect quality","Five stars","Highly recommend","","","","",positive,0.92,220
+15,facebook,"Terrible quality","Broke after one day","Poor materials","Regret purchasing","Worst experience","","","","","",negative,0.12,3
+16,instagram,"It's fine","Nothing extraordinary","Average quality","Fair price","Okay product","","","","","",neutral,0.48,35
+17,twitter,"Fantastic product","Exceeded all expectations","Love the features","Great quality","Will buy more","Amazing design","","","","",positive,0.89,190
+18,facebook,"Not worth the money","Poor quality","Bad customer service","Disappointed","Regret buying","","","","","",negative,0.22,9
+19,instagram,"Good product","Decent quality","Fair price","Satisfied","Worth buying","","","","","",positive,0.72,80
+20,twitter,"Average product","Could be better","Nothing special","Okay quality","Fair price","","","","","",neutral,0.42,28
+21,twitter,"Incredible quality","Love this so much","Perfect in every way","Amazing product","Highly recommended","Best purchase","","","","",positive,0.94,250
+22,facebook,"Awful experience","Terrible product","Poor quality","Complete waste","Never buying again","Horrible service","","","","",negative,0.14,4
+23,instagram,"It's alright","Decent enough","Fair quality","Okay for price","Average product","","","","","",neutral,0.52,32
+24,twitter,"Great value","Love the quality","Perfect size","Excellent product","Recommended","","","","","",positive,0.78,110
+25,facebook,"Not good","Poor materials","Breaks easily","Disappointed","Bad quality","","","","","",negative,0.28,15

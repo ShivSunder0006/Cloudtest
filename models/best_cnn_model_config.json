@@ -1,0 +1,20 @@
+{
+  "train_config": {
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "num_epochs": 3
+  },
+  "model_config": {
+    "embed_dim": 128,
+    "filter_sizes": [
+      3,
+      4,
+      5
+    ],
+    "num_filters": 100,
+    "dropout": 0.3,
+    "output_dim": 3
+  },
+  "vocab_size": 28,
+  "training_date": "2025-09-14T15:06:07.078659"
+}

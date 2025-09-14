@@ -1,0 +1,24 @@
+{
+    "api": {
+        "host": "0.0.0.0",
+        "port": 8000,
+        "workers": 1,
+        "log_level": "info",
+        "reload": false
+    },
+    "streamlit": {
+        "host": "0.0.0.0",
+        "port": 8501,
+        "headless": true,
+        "enableCORS": false
+    },
+    "model": {
+        "default_model": "best_cnn_model",
+        "max_batch_size": 1000,
+        "timeout": 30
+    },
+    "security": {
+        "cors_origins": ["*"],
+        "max_file_size": "10MB"
+    }
+}
